@@ -70,6 +70,13 @@ Play NNG4: https://adam.math.hhu.de/#/g/leanprover-community/NNG4
 - Languages: French and English
 - Use: Teaching beginners with readable proof language
 
+** TheoremOS proof replay
+- URL: https://app.theoremos.top/practice.html?lang=en
+- Access: Preset browser exercise, no account or model key needed
+- Use: After =O1Sort=, try =rfl= against both addition goals. Read which
+  declaration still needs a proof, then replay the =Nat.zero_add= repair with
+  both original declarations in place.
+
 * University Courses (2025-2026)
 
 ** An Introduction to Lean 4 (Valencia)
